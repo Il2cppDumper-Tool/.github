@@ -65,3 +65,7 @@ Users are responsible for ensuring compliance with applicable laws and software 
 `ENGINEERING` · `RESEARCH` · `DEVELOPMENT`
 
 *An independent technical project ecosystem.*
+
+---
+
+*Based on projects by their respective original authors. Modified and maintained by [Mr D](https://github.com/dsgaming-mrd).*
