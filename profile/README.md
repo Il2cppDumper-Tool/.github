@@ -1,114 +1,66 @@
-&#x20;\<div align="center">
-
-\<br/>
-
 # IL2CPP DUMPER TOOL
 
-**IL2CPP TOOLING & ENGINEERING**
+\<p align="center">   \<img src="[https://img.shields.io/badge/IL2CPP-ENGINEERING-1677C8?style=for-the-badge](https://img.shields.io/badge/IL2CPP-ENGINEERING-1677C8?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/RESEARCH-AND_DEVELOPMENT-30363D?style=for-the-badge](https://img.shields.io/badge/RESEARCH-AND_DEVELOPMENT-30363D?style=for-the-badge)" /> \</p>
 
-A specialized collection of tools, implementations, and research focused on the IL2CPP ecosystem.
+\<p align="center">   \<strong>Specialized tooling for the IL2CPP ecosystem.\</strong> \</p>
 
-\<br/>
+\<p align="center">   \<a href="[https://github.com/orgs/Il2cppDumper-Tool/repositories](https://github.com/orgs/Il2cppDumper-Tool/repositories)">Repositories\</a> ·   \<a href="[https://github.com/Il2cppDumper-Tool](https://github.com/Il2cppDumper-Tool)">Organization\</a> \</p>
+
+---
+
+### 01 / OVERVIEW
+
+IL2CPP Dumper Tool is an independent engineering initiative focused on the development, modification, and improvement of specialized tools for analyzing Unity IL2CPP applications.
+
+The organization brings together different implementations and utilities designed to address compatibility challenges across various game architectures, metadata formats, and binary structures.
+
+### 02 / TECHNICAL DOMAINS
+
+| DOMAIN                        | DESCRIPTION                                                 |
+| :---------------------------- | :---------------------------------------------------------- |
+| **Binary Analysis**           | Analysis of executable binaries and runtime structures.     |
+| **Metadata Processing**       | Processing custom, encrypted, and non-standard metadata.    |
+| **Tool Development**          | Developing and extending IL2CPP dumping utilities.          |
+| **Compatibility Engineering** | Adapting tools to different implementations and structures. |
+
+### 03 / PROJECT ECOSYSTEM
+
+Our repositories contain independent tools, modified implementations, and supporting utilities.
+
+Each project addresses a specific technical requirement within the IL2CPP ecosystem.
+
+**Explore the repositories:**
+
+[→ Browse all projects](https://github.com/orgs/Il2cppDumper-Tool/repositories)
+
+### 04 / TECHNOLOGY
+
+
+
+
 
 
 \
 
 
-\<br/>
+### 05 / DEVELOPMENT PRINCIPLES
 
-\</div>
+- **Precision** — Prioritize accurate analysis and reliable implementations.
+- **Compatibility** — Account for differences between IL2CPP implementations.
+- **Modularity** — Build maintainable and extensible tools.
+- **Continuous Improvement** — Refine existing solutions and explore new approaches.
 
----
+### 06 / DISCLAIMER
 
-## / 01 — Overview
+Projects are intended for educational purposes, software research, and authorized analysis.
 
-IL2CPP Dumper Tool is a collection of independently developed and modified utilities dedicated to the analysis of Unity IL2CPP applications.
-
-The organization focuses on extending existing tooling, addressing implementation-specific limitations, and exploring solutions for binaries with encrypted metadata, customized data layouts, and non-standard structures.
-
-Our repositories bring together different approaches and implementations under one technical ecosystem.
-
-## / 02 — Engineering Focus
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-**01. Binary Analysis**
-
-Working with IL2CPP binaries, executable structures, and runtime-related data.
-
-\</td>
-\<td width="50%" valign="top">
-
-**02. Metadata Processing**
-
-Handling metadata formats, custom layouts, and encrypted data representations.
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-**03. Tool Engineering**
-
-Modifying, extending, and maintaining existing dumping utilities.
-
-\</td>
-\<td width="50%" valign="top">
-
-**04. Compatibility**
-
-Adapting implementations to different Unity versions and game-specific structures.
-
-\</td> \</tr> \</table>
-
-## / 03 — Repository Ecosystem
-
-Our repositories contain individual projects with different purposes and implementations.
-
-| Category         | Description                                           |
-| :--------------- | :---------------------------------------------------- |
-| Dumping Tools    | IL2CPP dumping utilities and modified implementations |
-| Metadata Tools   | Metadata processing and compatibility solutions       |
-| GUI Applications | Graphical interfaces for specialized utilities        |
-| Supporting Tools | Additional components and development utilities       |
-
-\<div align="center">
-
-[ **VIEW ALL PROJECTS →** ](https://github.com/orgs/Il2cppDumper-Tool/repositories)
-
-\</div>
-
-## / 04 — Technology
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=cpp,c,cs,python,cmake,git,windows,linux,visualstudio&perline=9](https://skillicons.dev/icons?i=cpp,c,cs,python,cmake,git,windows,linux,visualstudio\&perline=9)" />
-
-\</div>
-
-## / 05 — Development Principles
-
-- **Compatibility First** — Handle differences between implementations rather than assuming a universal structure.
-- **Modular Design** — Keep tools and components maintainable and extensible.
-- **Technical Accuracy** — Prioritize reliable analysis and reproducible results.
-- **Continuous Improvement** — Refine existing implementations and explore alternative approaches.
-
-## / 06 — Disclaimer
-
-Projects within this organization are intended for educational purposes, software research, and authorized analysis.
-
-Users are responsible for ensuring that their use of these tools complies with applicable laws and software terms.
+Users are responsible for ensuring compliance with applicable laws and software terms.
 
 ---
 
-\<div align="center">
+\<p align="center">
+&#x20; \*\*IL2CPP DUMPER TOOL\*\*
 
-**IL2CPP DUMPER TOOL**
+`ENGINEERING` · `RESEARCH` · `DEVELOPMENT`
 
-`ENGINEERING` / `RESEARCH` / `DEVELOPMENT`
-
-\<sub>An independent technical project ecosystem.\</sub>
-
-\</div>
+\</p>
