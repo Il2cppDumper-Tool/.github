@@ -26,11 +26,9 @@ Focused on exploring different game architectures, analyzing binary structures, 
 <!-- ORG_STATS:START -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/⭐_TOTAL_STARS-Updating...-007acc?style=for-the-badge" alt="Total Stars" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/🍴_TOTAL_FORKS-Updating...-007acc?style=for-the-badge" alt="Total Forks" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/📦_TOTAL_REPOSITORIES-Updating...-007acc?style=for-the-badge" alt="Total Repositories" />
+  <img src="https://img.shields.io/badge/TOTAL_STARS-52-007acc?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/TOTAL_FORKS-16-007acc?style=for-the-badge&logo=git&logoColor=white" alt="Total Forks" />
+  <img src="https://img.shields.io/badge/TOTAL_REPOSITORIES-8-007acc?style=for-the-badge&logo=github&logoColor=white" alt="Total Repositories" />
 </p>
 
 <!-- ORG_STATS:END -->
