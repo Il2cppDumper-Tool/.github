@@ -4,70 +4,55 @@
 
 **Specialized tooling for the IL2CPP ecosystem.**
 
-![IL2CPP](https://img.shields.io/badge/IL2CPP-ENGINEERING-1677C8?style=for-the-badge)
-![Research](https://img.shields.io/badge/RESEARCH-DEVELOPMENT-30363D?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/PROJECTS-OPEN_SOURCE-238636?style=for-the-badge)
-
 [EXPLORE REPOSITORIES](https://github.com/orgs/Il2cppDumper-Tool/repositories) · [ORGANIZATION](https://github.com/Il2cppDumper-Tool)
 
 ---
 
 ## 01 / OVERVIEW
 
-IL2CPP Dumper Tool is an independent engineering initiative focused on developing, modifying, and improving specialized tools for analyzing Unity IL2CPP applications.
+An independent collection of specialized IL2CPP tools, modified implementations, and research utilities.
 
-The organization brings together different implementations and utilities designed to address compatibility challenges across various game architectures, metadata formats, and binary structures.
+Focused on exploring different game architectures, analyzing binary structures, and addressing compatibility challenges across custom and non-standard metadata formats.
+
+| AREA | FOCUS |
+|:---|:---|
+| **Binary Analysis** | Executable and runtime structure analysis. |
+| **Metadata Processing** | Custom, encrypted, and non-standard metadata. |
+| **Tool Development** | Modified and extended IL2CPP utilities. |
+| **Compatibility Engineering** | Adaptation to different implementations. |
 
 ## 02 / ORGANIZATION STATISTICS
 
 <!-- ORG_STATS:START -->
 
-| STATISTIC | TOTAL |
-|:---|---:|
-| ⭐ Total Stars | Updating... |
-| 🍴 Total Forks | Updating... |
-| 👁️ Total Views (14 days) | Updating... |
-| 📦 Total Repositories | Updating... |
+<p align="center">
+  <img src="https://img.shields.io/badge/⭐_TOTAL_STARS-Updating...-007acc?style=for-the-badge" alt="Total Stars" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/🍴_TOTAL_FORKS-Updating...-007acc?style=for-the-badge" alt="Total Forks" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/📦_TOTAL_REPOSITORIES-Updating...-007acc?style=for-the-badge" alt="Total Repositories" />
+</p>
 
 <!-- ORG_STATS:END -->
 
-<sub>Statistics are automatically updated daily via GitHub Actions.</sub>
-
-## 03 / TECHNICAL DOMAINS
-
-| DOMAIN | DESCRIPTION |
-|:---|:---|
-| **Binary Analysis** | Analysis of executable binaries and runtime structures. |
-| **Metadata Processing** | Processing custom, encrypted, and non-standard metadata. |
-| **Tool Development** | Developing and extending IL2CPP dumping utilities. |
-| **Compatibility Engineering** | Adapting tools to different implementations and structures. |
-
-## 04 / PROJECT ECOSYSTEM
+## 03 / PROJECT ECOSYSTEM
 
 Our repositories contain independent tools, modified implementations, and supporting utilities.
 
 Each project addresses specific technical requirements within the IL2CPP ecosystem.
 
-**[→ Browse all repositories](https://github.com/orgs/Il2cppDumper-Tool/repositories)**
+[**→ Browse all repositories**](https://github.com/orgs/Il2cppDumper-Tool/repositories)
 
-## 05 / TECHNOLOGY
+## 04 / TECHNOLOGY
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## 06 / DEVELOPMENT PRINCIPLES
+## 05 / DEVELOPMENT PRINCIPLES
 
 - **Precision** — Prioritize accurate analysis and reliable implementations.
 - **Compatibility** — Account for differences between IL2CPP implementations.
 - **Modularity** — Build maintainable and extensible tools.
 - **Continuous Improvement** — Refine existing solutions and explore new approaches.
 
-## 07 / DISCLAIMER
+## 06 / DISCLAIMER
 
 Projects are intended for educational purposes, software research, and authorized analysis.
 
@@ -83,4 +68,4 @@ Users are responsible for ensuring compliance with applicable laws and software 
 
 ---
 
-*Based on projects by their respective original authors. Modified and maintained by [Mr D](https://github.com/dsgaming-mrd).* 
+*Based on projects by their respective original authors. Modified and maintained by [Mr D](https://github.com/dsgaming-mrd).*
