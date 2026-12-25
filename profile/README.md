@@ -18,7 +18,22 @@ IL2CPP Dumper Tool is an independent engineering initiative focused on developin
 
 The organization brings together different implementations and utilities designed to address compatibility challenges across various game architectures, metadata formats, and binary structures.
 
-## 02 / TECHNICAL DOMAINS
+## 02 / ORGANIZATION STATISTICS
+
+<!-- ORG_STATS:START -->
+
+| STATISTIC | TOTAL |
+|:---|---:|
+| ⭐ Total Stars | Updating... |
+| 🍴 Total Forks | Updating... |
+| 👁️ Total Views (14 days) | Updating... |
+| 📦 Total Repositories | Updating... |
+
+<!-- ORG_STATS:END -->
+
+<sub>Statistics are automatically updated daily via GitHub Actions.</sub>
+
+## 03 / TECHNICAL DOMAINS
 
 | DOMAIN | DESCRIPTION |
 |:---|:---|
@@ -27,7 +42,7 @@ The organization brings together different implementations and utilities designe
 | **Tool Development** | Developing and extending IL2CPP dumping utilities. |
 | **Compatibility Engineering** | Adapting tools to different implementations and structures. |
 
-## 03 / PROJECT ECOSYSTEM
+## 04 / PROJECT ECOSYSTEM
 
 Our repositories contain independent tools, modified implementations, and supporting utilities.
 
@@ -35,7 +50,7 @@ Each project addresses specific technical requirements within the IL2CPP ecosyst
 
 **[→ Browse all repositories](https://github.com/orgs/Il2cppDumper-Tool/repositories)**
 
-## 04 / TECHNOLOGY
+## 05 / TECHNOLOGY
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -45,14 +60,14 @@ Each project addresses specific technical requirements within the IL2CPP ecosyst
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 05 / DEVELOPMENT PRINCIPLES
+## 06 / DEVELOPMENT PRINCIPLES
 
 - **Precision** — Prioritize accurate analysis and reliable implementations.
 - **Compatibility** — Account for differences between IL2CPP implementations.
 - **Modularity** — Build maintainable and extensible tools.
 - **Continuous Improvement** — Refine existing solutions and explore new approaches.
 
-## 06 / DISCLAIMER
+## 07 / DISCLAIMER
 
 Projects are intended for educational purposes, software research, and authorized analysis.
 
@@ -68,4 +83,4 @@ Users are responsible for ensuring compliance with applicable laws and software 
 
 ---
 
-*Based on projects by their respective original authors. Modified and maintained by [Mr D](https://github.com/dsgaming-mrd).*
+*Based on projects by their respective original authors. Modified and maintained by [Mr D](https://github.com/dsgaming-mrd).* 
