@@ -1,0 +1,93 @@
+
+name: Update Organization Statistics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Update Organization Statistics
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+
+            const org = context.repo.owner;
+            const repo = context.repo.repo;
+            const filePath = "profile/README.md";
+
+            // Get all public repositories
+            const repos = await github.paginate(
+              github.rest.repos.listForOrg,
+              {
+                org,
+                type: "public",
+                per_page: 100
+              }
+            );
+
+            // Calculate statistics
+            const stars = repos.reduce(
+              (total, item) => total + item.stargazers_count, 0
+            );
+
+            const forks = repos.reduce(
+              (total, item) => total + item.forks_count, 0
+            );
+
+            const totalRepos = repos.length;
+
+            // Get current README
+            const response = await github.rest.repos.getContent({
+              owner: org,
+              repo,
+              path: filePath
+            });
+
+            const sha = response.data.sha;
+            let readme = Buffer.from(
+              response.data.content,
+              "base64"
+            ).toString("utf8");
+
+            // Generate badges
+            const badges = [
+              `<p align="center">`,
+              `  <img src="https://img.shields.io/badge/TOTAL_STARS-${stars}-007acc?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars" />`,
+              `  <img src="https://img.shields.io/badge/TOTAL_FORKS-${forks}-007acc?style=for-the-badge&logo=git&logoColor=white" alt="Total Forks" />`,
+              `  <img src="https://img.shields.io/badge/TOTAL_REPOSITORIES-${totalRepos}-007acc?style=for-the-badge&logo=github&logoColor=white" alt="Total Repositories" />`,
+              `</p>`
+            ].join("\n");
+
+            const updated = readme.replace(
+              /<!-- ORG_STATS:START -->[\s\S]*?<!-- ORG_STATS:END -->/,
+              `<!-- ORG_STATS:START -->\n\n${badges}\n\n<!-- ORG_STATS:END -->`
+            );
+
+            if (updated === readme) {
+              throw new Error("Statistics markers not found in README.");
+            }
+
+            // Commit updated README
+            await github.rest.repos.createOrUpdateFileContents({
+              owner: org,
+              repo,
+              path: filePath,
+              message: "chore: update organization statistics",
+              content: Buffer.from(updated).toString("base64"),
+              sha
+            });
+
+            console.log({
+              totalStars: stars,
+              totalForks: forks,
+              totalRepositories: totalRepos
+            });
